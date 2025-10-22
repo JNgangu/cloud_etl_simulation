@@ -1,6 +1,6 @@
 """
 Project: Cloud ETL Concept (AWS Simulation)
-Author: Joe Nganu
+Author: Joe Ngangu
 Description:
 Simulates a cloud-based ETL pipeline by extracting data from a public API,
 transforming it with Pandas, and uploading it to AWS S3 using the Boto3 SDK.
